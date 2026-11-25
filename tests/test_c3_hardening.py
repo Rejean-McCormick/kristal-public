@@ -65,7 +65,7 @@ class HardeningTests(unittest.TestCase):
         before=(root/'.kristal/bootstrap-state.json').read_bytes()
         result=repository_audit.audit(root)
         self.assertEqual(result['repository'],'kristal-public')
-        self.assertEqual(result['collection_integrity'],'BLOCKED')
+        self.assertEqual(result['collection_integrity'],'STRUCTURALLY_VALID_ONLY')
         self.assertEqual(result['collection_index_present'], (root/'kristals/index.json').is_file())
         self.assertFalse(result['approval_to_publish'])
         self.assertEqual(result['c1_independent_qualification'],'NOT_VERIFIED')
