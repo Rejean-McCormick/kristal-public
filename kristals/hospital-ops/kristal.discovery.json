@@ -1,0 +1,35 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:hospital-ops",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "primary_archetype": "ARK-04",
+    "supporting_archetypes": [
+      "ARK-11",
+      "ARK-18"
+    ],
+    "primary_usage": "PRF-17",
+    "usage_slug": "operations-hopital",
+    "usage_family": "procedures",
+    "domain": "health",
+    "organization": "single"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "hospitalops.procedural-reference",
+    "organization": "single",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/conditional-process-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 36359,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:87d5c2e4efef544caec94f49028767ad77f7c9bb65241c322352768a9a9a563d",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

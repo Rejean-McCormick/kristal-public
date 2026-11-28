@@ -1,0 +1,57 @@
+{
+  "format": "kristal.reader-inventory/1.0",
+  "state_ref": "urn:kristal:state:hospital-ops",
+  "source_fingerprint": "sha256:87d5c2e4efef544caec94f49028767ad77f7c9bb65241c322352768a9a9a563d",
+  "size_class": "tiny",
+  "measurement": {
+    "status": "measured_referenced_local_files",
+    "scope": "registered canonical sources, materialization descriptors/blobs, and built v9 payloads",
+    "external_or_unlocated_blob_count": 0,
+    "missing_local_blob_count": 0,
+    "not_measured": [
+      "unregistered workspace files",
+      "external payloads",
+      "JSON nesting depth",
+      "largest JSONL record"
+    ]
+  },
+  "storage": {
+    "tracked_local_bytes": 36359,
+    "tracked_file_count": 3,
+    "max_tracked_file_bytes": 18490,
+    "materialization_segment_count": 0,
+    "max_json_depth": null,
+    "max_record_bytes": null
+  },
+  "cardinality": {
+    "canonical_artifacts": 1,
+    "external_references": 0,
+    "entities": null,
+    "relations": null,
+    "sub_kristals": null
+  },
+  "files": [
+    {
+      "path": "build/v9/artifacts/urn-kristal-hospital-ops-procedural-reference-a8a68fab3e.logical-artifact.json",
+      "role": "generated_logical_artifact",
+      "media_type": "application/json",
+      "size_bytes": 18490,
+      "sha256": "sha256:e7b38da29cc217eff49fc49856d19ba98e0dd230c6fae34aab91c642834ccd91"
+    },
+    {
+      "path": "build/v9/state-snapshot.json",
+      "role": "state_candidate",
+      "media_type": "application/json",
+      "size_bytes": 804,
+      "sha256": "sha256:d8f4e4c39685f9e66eaaa1da4048b5caf917c0d9bc89d5a87754b953a27e693c"
+    },
+    {
+      "path": "canon/operations/parcours.json",
+      "role": "canonical_source",
+      "media_type": "application/json",
+      "size_bytes": 17065,
+      "sha256": "sha256:a3bb875974c8e41c42a57ac991b6c64bb79951d67d23094deaa928902cc96a5c"
+    }
+  ],
+  "segments": []
+}

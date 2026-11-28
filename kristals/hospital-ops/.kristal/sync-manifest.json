@@ -1,0 +1,201 @@
+{
+  "format": "kristal.github-sync-manifest/1.0",
+  "manager_version": "0.1.0a15.post2",
+  "read_surface_format": "kristal.github-read-surface/1.0",
+  "local_kit_version": "4.0.0-draft.4",
+  "slug": "hospital-ops",
+  "title": "Kristal Hospital Ops",
+  "target_root": "kristals/hospital-ops",
+  "entrypoint": "AI_START_HERE.md",
+  "state_ref": "urn:kristal:state:hospital-ops",
+  "state_logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:b63ef283d0df19b53478ca065d7d1f73619ce843fbcb140a57ca8bf1768ac3cc"
+  },
+  "surface_digest": "sha256:8f30b0fd314284f5f0941413683bf8f519d8bf8d7afab9774aef9e3b79c2338c",
+  "file_count": 29,
+  "total_bytes": 69138,
+  "materialization_object_count": 0,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "role": "ai_instructions",
+      "size": 1278,
+      "sha256": "sha256:15f71b8dc9fa3fb1ef0981daa891bb1057d0aaa70f041a1cda0705dc5f379405"
+    },
+    {
+      "path": "AI_MANIFEST.json",
+      "role": "ai_manifest",
+      "size": 1920,
+      "sha256": "sha256:fe9e80e7ab649730b9cc946231d86244369ab3e06f5ecb693759545525d81ecb"
+    },
+    {
+      "path": "AI_START_HERE.md",
+      "role": "ai_entrypoint",
+      "size": 2627,
+      "sha256": "sha256:10aed7be4dca93df11a492b435868a4421988d406392187527c5b156b253529a"
+    },
+    {
+      "path": "README.md",
+      "role": "overview",
+      "size": 2158,
+      "sha256": "sha256:d1935e4127f2ffbfdd1329bb5f3861ce884cad5a4d517bfea9ccf25690e1fb3e"
+    },
+    {
+      "path": "ai/CONTEXT.md",
+      "role": "ai_context",
+      "size": 5224,
+      "sha256": "sha256:6e3b685581fe6eecc245841e9dc1f298e273f06ab652b211a4d81508a1c124ba"
+    },
+    {
+      "path": "ai/COVERAGE.json",
+      "role": "ai_coverage",
+      "size": 1240,
+      "sha256": "sha256:6bfad50b3ec4ad1cfd800509f5a1edeed23790b9a0a41f83a27eaefa618e05cb"
+    },
+    {
+      "path": "ai/GLOSSARY.md",
+      "role": "ai_glossary",
+      "size": 573,
+      "sha256": "sha256:51554dc6724075cc8481c44c79e74761bd8bb312d07ab5e971801c8a8b8ec287"
+    },
+    {
+      "path": "ai/INDEX.json",
+      "role": "ai_index",
+      "size": 4536,
+      "sha256": "sha256:328f623fe6fbb995999411b2ae03635b0afab6398b96d72f3315f4a0f9d71b0b"
+    },
+    {
+      "path": "ai/QUESTIONS.md",
+      "role": "ai_navigation",
+      "size": 592,
+      "sha256": "sha256:bef2b43e98e70900884ac08b37afc87ff4811aed01ad282c7fbbcb81be234711"
+    },
+    {
+      "path": "ai/RELATIONS.json",
+      "role": "ai_relations",
+      "size": 787,
+      "sha256": "sha256:f5c920dd7c4905b2311a836df998526b93e8da88f2b8588bd55840bb7c0ea029"
+    },
+    {
+      "path": "canon/operations/parcours.json",
+      "role": "canonical_content",
+      "size": 17065,
+      "sha256": "sha256:a3bb875974c8e41c42a57ac991b6c64bb79951d67d23094deaa928902cc96a5c"
+    },
+    {
+      "path": "canon/state.index.json",
+      "role": "semantic_index",
+      "size": 708,
+      "sha256": "sha256:b2a2994af34d0ec1cc97b15932c68c8eb58f7dd4b864843a22d4f36694213d22"
+    },
+    {
+      "path": "derived/reader-inventory.json",
+      "role": "reader_inventory",
+      "size": 1857,
+      "sha256": "sha256:8d1d032992d81fd16955ef98eef9912688792129750ac657cb6e3a4f0570c89f"
+    },
+    {
+      "path": "derived/reader-profile.json",
+      "role": "reader_profile",
+      "size": 2680,
+      "sha256": "sha256:dbb30b85c03465b7774c3383147671c6f1f00cf342e8e538118a516d6a5b74cb"
+    },
+    {
+      "path": "docs/00_INTENT_AND_SCOPE.md",
+      "role": "documentation",
+      "size": 772,
+      "sha256": "sha256:bea3ed5bcfeb7274d6e987fa4829abc076229232551b5fdc7a88843d3b2c2685"
+    },
+    {
+      "path": "docs/01_SEMANTIC_BOUNDARY.md",
+      "role": "documentation",
+      "size": 735,
+      "sha256": "sha256:da8884d0d9acc624a4d31196bf9acca23c44f9bcbab8f6c106e6926d364fa40d"
+    },
+    {
+      "path": "docs/02_NATIVE_MODEL.md",
+      "role": "documentation",
+      "size": 807,
+      "sha256": "sha256:b391ce65cad03ca294ccd801b8a8e718e9c3cc72ac1bfea606b0c4b74d41f4ed"
+    },
+    {
+      "path": "docs/03_EPISTEMIC_MODEL.md",
+      "role": "documentation",
+      "size": 960,
+      "sha256": "sha256:37dd33e6c4a8c387f90a3cdbcb2d1416a0ae692e370de4cc6772747203c701ff"
+    },
+    {
+      "path": "docs/04_CANONICAL_DERIVED.md",
+      "role": "documentation",
+      "size": 728,
+      "sha256": "sha256:e984e9bc5f7f615f80d73eadda97cb3ff806338040fb1327d76fa50d1662f566"
+    },
+    {
+      "path": "docs/05_ORIENTATIONS.md",
+      "role": "documentation",
+      "size": 681,
+      "sha256": "sha256:44f161d3e539b82b14cf45588326f301d07c40f87b4df2cfd65471073315d5b7"
+    },
+    {
+      "path": "docs/06_VALIDATION.md",
+      "role": "documentation",
+      "size": 1489,
+      "sha256": "sha256:f89831cac3b0d3baacc895e3acfa70a1169dea446c85dc079636896ac534253f"
+    },
+    {
+      "path": "docs/07_HOSTING_AND_PUBLICATION.md",
+      "role": "documentation",
+      "size": 976,
+      "sha256": "sha256:fc710f0a553903ce421222990333c576b435cf33e5cbef9ca5e1cf8267ecdcc5"
+    },
+    {
+      "path": "docs/08_GLOSSARY.md",
+      "role": "documentation",
+      "size": 573,
+      "sha256": "sha256:51554dc6724075cc8481c44c79e74761bd8bb312d07ab5e971801c8a8b8ec287"
+    },
+    {
+      "path": "docs/PROFILE_NOTES.md",
+      "role": "documentation",
+      "size": 368,
+      "sha256": "sha256:faf8bfa04286353b9522081ea94f5203aa66edf6948cbf41e3d6334121ab0cf9"
+    },
+    {
+      "path": "kristal.discovery.json",
+      "role": "reader_discovery",
+      "size": 1087,
+      "sha256": "sha256:562cc3433d7f8b0a1e6be1159fd8fc16a5c8408db5343e6f6d5aa8d85afc8c79"
+    },
+    {
+      "path": "sources/inventory.json",
+      "role": "source_material",
+      "size": 4932,
+      "sha256": "sha256:f36833432ddb1c670a710fd1e0a9f9488052ba3ab036d9c1ca06530da52705ed"
+    },
+    {
+      "path": "sources/pdf-lock.json",
+      "role": "source_material",
+      "size": 4452,
+      "sha256": "sha256:826c0c95bd89482c239267d475e65c3217c9950809739952441e8a1db56caff2"
+    },
+    {
+      "path": "sources/source-catalog.json",
+      "role": "provenance_catalog",
+      "size": 6529,
+      "sha256": "sha256:806e4978ef221998fcd1b43c7cc781264189bced17ea06c4f3d7d18e6acf8201"
+    },
+    {
+      "path": "state/state-snapshot.json",
+      "role": "state_snapshot",
+      "size": 804,
+      "sha256": "sha256:d8f4e4c39685f9e66eaaa1da4048b5caf917c0d9bc89d5a87754b953a27e693c"
+    }
+  ],
+  "policy": {
+    "derived_read_surface": true,
+    "sync_is_not_publication": true,
+    "activation_is_separate": true,
+    "materialization_blobs_are_not_implicitly_copied": true
+  }
+}

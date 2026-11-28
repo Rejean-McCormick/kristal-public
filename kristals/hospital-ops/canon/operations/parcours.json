@@ -1,0 +1,470 @@
+{
+  "format": "hospitalops.procedural-reference/1.0",
+  "release": "1.0.0",
+  "language": "fr-CA",
+  "intended_use": "reference_documentaire",
+  "authority": {
+    "editorial": "urn:kristal:hospital-ops:authority:editorial",
+    "clinical_approval": "not_recorded",
+    "execution": "external",
+    "public_release": "not_requested"
+  },
+  "concept_registries": [
+    {
+      "id": "medikristal-public-index",
+      "owner": "MediKristal",
+      "access": "read_only",
+      "identification": [
+        "system",
+        "code",
+        "version"
+      ]
+    }
+  ],
+  "pathways": [
+    {
+      "id": "triage-quebec",
+      "title": "Triage à l’urgence au Québec",
+      "type": "triage",
+      "scope": "Cadre professionnel au Québec",
+      "coverage": "processus_documente_partiellement",
+      "references": [
+        "oiiq-triage",
+        "etg"
+      ],
+      "sections": [
+        {
+          "id": "motif",
+          "label": "Raison de consultation et priorité",
+          "source": "oiiq-triage",
+          "locator": "§ 3.2, p. 23",
+          "summary": "Le guide relie le motif de consultation aux modificateurs et à la priorité évaluée par l’infirmière."
+        },
+        {
+          "id": "reevaluation",
+          "label": "Réévaluation en attente",
+          "source": "oiiq-triage",
+          "locator": "§ 3.1.4, p. 22",
+          "summary": "Le guide couvre la surveillance et la documentation de l’évolution avant la prise en charge."
+        },
+        {
+          "id": "premier-regard",
+          "label": "Évaluation visuelle rapide",
+          "source": "oiiq-triage",
+          "locator": "§ 3.1.1, p. 19–20"
+        },
+        {
+          "id": "evaluation-breve",
+          "label": "Évaluation brève",
+          "source": "oiiq-triage",
+          "locator": "§ 3.1.2, p. 20"
+        },
+        {
+          "id": "evaluation-complete",
+          "label": "Évaluation complète",
+          "source": "oiiq-triage",
+          "locator": "§ 3.1.3, p. 21"
+        },
+        {
+          "id": "orientation",
+          "label": "Orientation vers une aire de soins ou d’attente",
+          "source": "oiiq-triage",
+          "locator": "§ 3.4, p. 24"
+        }
+      ],
+      "review_notes": [
+        "La cotation renvoie à l’ÉTG. Consulter l’échelle à sa source et vérifier les droits avant toute reproduction logicielle."
+      ],
+      "workflow": {
+        "scope": "Lecture documentaire des passages sélectionnés",
+        "entry": "premier-regard",
+        "role": "Personnel infirmier au triage",
+        "transitions": [
+          {
+            "from": "premier-regard",
+            "to": "orientation",
+            "when": "L’infirmière constate un besoin de prise en charge immédiate ou oriente vers l’aire d’attente appropriée.",
+            "source": "oiiq-triage",
+            "locator": "§ 3.1.1, p. 20"
+          },
+          {
+            "from": "premier-regard",
+            "to": "evaluation-breve",
+            "when": "L’infirmière choisit l’évaluation brève.",
+            "source": "oiiq-triage",
+            "locator": "§ 3.1.1–3.1.2, p. 20"
+          },
+          {
+            "from": "premier-regard",
+            "to": "evaluation-complete",
+            "when": "L’infirmière choisit l’évaluation complète.",
+            "source": "oiiq-triage",
+            "locator": "§ 3.1.1–3.1.3, p. 20–21"
+          },
+          {
+            "from": "evaluation-complete",
+            "to": "motif",
+            "when": "L’évaluation complète vise à attribuer une priorité selon l’ÉTG, en ciblant les éléments pertinents pour la consultation.",
+            "source": "oiiq-triage",
+            "locator": "§ 3.1.3 et § 3.2, p. 21 et 23"
+          },
+          {
+            "from": "orientation",
+            "to": "reevaluation",
+            "when": "La personne reste en attente de prise en charge et une réévaluation est requise selon l’ÉTG.",
+            "source": "oiiq-triage",
+            "locator": "§ 3.1.4, p. 22"
+          }
+        ],
+        "limits": [
+          "Les branches sont une indexation partielle du texte. Aucun barème ÉTG ou seuil médical n’est transcrit."
+        ]
+      }
+    },
+    {
+      "id": "triage-iitt",
+      "title": "Triage interagences en établissement",
+      "type": "triage",
+      "scope": "Outil IITT, édition française",
+      "coverage": "sections_indexees",
+      "references": [
+        "who-iitt-fr"
+      ],
+      "sections": [
+        {
+          "id": "adulte",
+          "label": "Fiche adultes et enfants plus âgés",
+          "source": "who-iitt-fr",
+          "locator": "Fiche de triage ≥ 12 ans"
+        },
+        {
+          "id": "enfant",
+          "label": "Fiche pédiatrique",
+          "source": "who-iitt-fr",
+          "locator": "Fiche de triage < 12 ans"
+        },
+        {
+          "id": "reference",
+          "label": "Carte de référence",
+          "source": "who-iitt-fr",
+          "locator": "Carte des signes à haut risque"
+        }
+      ],
+      "review_notes": [
+        "Cadre international distinct de l’ÉTG."
+      ]
+    },
+    {
+      "id": "infection-urinaire-inesss",
+      "title": "Investigation de l’infection urinaire",
+      "type": "investigation",
+      "scope": "Protocole médical national de l’INESSS et ses critères d’application",
+      "coverage": "sections_indexees",
+      "references": [
+        "inesss-iu-pmn",
+        "inesss-iu-oc"
+      ],
+      "sections": [
+        {
+          "id": "applicabilite",
+          "label": "Clientèle et contre-indications",
+          "source": "inesss-iu-pmn",
+          "locator": "Situation clinique ou clientèle et contre-indications"
+        },
+        {
+          "id": "cystite-sans-complication",
+          "label": "Cystite sans facteur de complication",
+          "source": "inesss-iu-pmn",
+          "locator": "Annexe 3"
+        },
+        {
+          "id": "cystite-avec-complication",
+          "label": "Cystite avec facteur de complication",
+          "source": "inesss-iu-pmn",
+          "locator": "Annexe 4"
+        },
+        {
+          "id": "pyelonephrite",
+          "label": "Pyélonéphrite",
+          "source": "inesss-iu-pmn",
+          "locator": "Annexe 5"
+        },
+        {
+          "id": "modele-ordonnance",
+          "label": "Modèle d’ordonnance associé",
+          "source": "inesss-iu-oc",
+          "locator": "Document distinct"
+        }
+      ],
+      "review_notes": [
+        "Les conditions d’habilitation d’un établissement se vérifient séparément."
+      ]
+    },
+    {
+      "id": "fievre-nourrisson-scp",
+      "title": "Fièvre du nourrisson — recommandations canadiennes",
+      "type": "investigation",
+      "scope": "Nourrissons de 90 jours ou moins en bon état général, selon le document",
+      "coverage": "sections_indexees",
+      "references": [
+        "cps-fievre",
+        "cps-fievre-figure-1",
+        "cps-fievre-figure-2"
+      ],
+      "sections": [
+        {
+          "id": "0-28",
+          "label": "Groupe de 0 à 28 jours",
+          "source": "cps-fievre-figure-1",
+          "locator": "Figure 1"
+        },
+        {
+          "id": "29-60",
+          "label": "Groupe de 29 à 60 jours",
+          "source": "cps-fievre-figure-2",
+          "locator": "Figure 2"
+        },
+        {
+          "id": "61-90",
+          "label": "Groupe de 61 à 90 jours",
+          "source": "cps-fievre",
+          "locator": "Section 61 à 90 jours"
+        }
+      ],
+      "review_notes": [
+        "Le guide de Sainte-Justine est une autre source avec ses propres groupes et conditions d’entrée."
+      ]
+    },
+    {
+      "id": "fievre-nourrisson-chu",
+      "title": "Fièvre du nourrisson — Sainte-Justine",
+      "type": "investigation",
+      "scope": "Population et lieux d’utilisation définis par le CHU Sainte-Justine",
+      "coverage": "sections_indexees",
+      "references": [
+        "chu-fievre"
+      ],
+      "sections": [
+        {
+          "id": "population",
+          "label": "Population et lieux d’utilisation",
+          "source": "chu-fievre",
+          "locator": "p. 5"
+        },
+        {
+          "id": "algorithmes",
+          "label": "Algorithmes ventilés par groupe d’âge",
+          "source": "chu-fievre",
+          "locator": "Sections de prise en charge selon l’âge"
+        }
+      ],
+      "review_notes": [
+        "Les formulaires internes mentionnés par le guide relèvent du CHU."
+      ]
+    },
+    {
+      "id": "asthme-chu",
+      "title": "Asthme sévère — Sainte-Justine",
+      "type": "prise_en_charge",
+      "scope": "Algorithme de l’urgence pédiatrique du CHU Sainte-Justine",
+      "coverage": "sections_indexees",
+      "references": [
+        "chu-asthme"
+      ],
+      "sections": [
+        {
+          "id": "algorithme",
+          "label": "Algorithme publié",
+          "source": "chu-asthme",
+          "locator": "p. 1"
+        }
+      ],
+      "review_notes": [
+        "Révision de 2019 identifiée. Confirmer la version de site avant tout usage opérationnel."
+      ]
+    },
+    {
+      "id": "avc-urgence-canada",
+      "title": "AVC aigu — évaluation et prise en charge à l’urgence",
+      "type": "prise_en_charge",
+      "scope": "Section 4 des recommandations canadiennes",
+      "coverage": "sections_indexees",
+      "references": [
+        "avc-module"
+      ],
+      "sections": [
+        {
+          "id": "evaluation",
+          "label": "Évaluation initiale par le service des urgences",
+          "source": "avc-module",
+          "locator": "§ 4.1"
+        }
+      ],
+      "review_notes": [
+        "Un établissement doit fournir ses autorités, ressources et circuits locaux."
+      ]
+    },
+    {
+      "id": "gestion-urgences-quebec",
+      "title": "Gestion et trajectoires des urgences",
+      "type": "organisation",
+      "scope": "Guide de gestion du réseau québécois",
+      "coverage": "sections_indexees",
+      "references": [
+        "quebec-gestion"
+      ],
+      "sections": [
+        {
+          "id": "objectifs",
+          "label": "Flux de clientèle et organisation des trajectoires",
+          "source": "quebec-gestion",
+          "locator": "Objectifs du guide"
+        }
+      ],
+      "review_notes": [
+        "Les créneaux, coûts et capacités courantes relèvent des services propriétaires."
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "id": "oiiq-triage",
+      "title": "Triage à l’urgence — lignes directrices",
+      "publisher": "OIIQ et CMQ",
+      "edition": "2e édition, 2019",
+      "kind": "cadre_professionnel",
+      "scope": "Urgence au Québec",
+      "url": "https://www.oiiq.org/documents/20147/237836/2510-triage-urgence-lignes-directrices-web.pdf",
+      "media": "pdf",
+      "sha256": "sha256:1299a96fa9c894d876daf73ec45c0ded49c936f7b1a5066bfb2cac8d1fc91c49"
+    },
+    {
+      "id": "who-iitt-fr",
+      "title": "Outil interagences de triage intégré",
+      "publisher": "OMS, CICR et MSF",
+      "edition": "Paramètre de révision éditeur 4f9416cc_2",
+      "kind": "outil_international",
+      "scope": "Triage en établissement, fiches adulte et pédiatrique",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt-french.pdf?sfvrsn=4f9416cc_2",
+      "media": "pdf",
+      "sha256": "sha256:1f94737abbe34ccfca03434ed9a5366502e154b24156f2638fbc324eb60e4f21"
+    },
+    {
+      "id": "cps-fievre",
+      "title": "La prise en charge des nourrissons de 90 jours ou moins, fiévreux mais dans un bon état général",
+      "publisher": "Société canadienne de pédiatrie",
+      "edition": "Voir date chez l’éditeur",
+      "kind": "recommandation_canadienne",
+      "scope": "Nourrissons de 90 jours ou moins, fiévreux et en bon état général",
+      "url": "https://cps.ca/fr/documents/position/la-prise-en-charge-des-nourrissons-de-90-jours-ou-moins-fievreux-mais-dans-un-bon-etat-general",
+      "media": "web"
+    },
+    {
+      "id": "cps-fievre-figure-1",
+      "title": "Fièvre du nourrisson — figure 1",
+      "publisher": "Société canadienne de pédiatrie",
+      "edition": "Figure 1",
+      "kind": "organigramme_canadien",
+      "scope": "Groupe 0 à 28 jours selon le document de principes",
+      "url": "https://cps.ca/uploads/documents/Management_of_well-appearing_febrile_young_infants_-_Figure_1_-_French.pdf",
+      "media": "pdf",
+      "sha256": "sha256:fc8b10c3dc9ab929633e9709ed8839ceab0c7364b0ec4a35b40235d2cd0aea87"
+    },
+    {
+      "id": "cps-fievre-figure-2",
+      "title": "Fièvre du nourrisson — figure 2",
+      "publisher": "Société canadienne de pédiatrie",
+      "edition": "Figure 2",
+      "kind": "organigramme_canadien",
+      "scope": "Groupe 29 à 60 jours selon le document de principes",
+      "url": "https://cps.ca/uploads/documents/Management_of_well-appearing_febrile_young_infants_-_Figure_2_-_French.pdf",
+      "media": "pdf",
+      "sha256": "sha256:a9eaf38bb7f6a042b7675fa836e17feca377f3194358e151a8440d09c86d0f50"
+    },
+    {
+      "id": "chu-fievre",
+      "title": "Fièvre chez le nourrisson de moins de 60 jours",
+      "publisher": "CHU Sainte-Justine",
+      "edition": "Révision février 2025",
+      "kind": "guide_etablissement",
+      "scope": "Nourrissons nés à terme en bon état général, selon les critères du CHU",
+      "url": "https://www.urgencehsj.ca/wp-content/uploads/Guide-clinique_Fievre-chez-nourrisson-de-moins-de-60-jours_20250214.pdf",
+      "media": "pdf",
+      "sha256": "sha256:92fc4211ddafebfa7ce10a7bbf46905ce0853707676767452619626439921c6a"
+    },
+    {
+      "id": "chu-asthme",
+      "title": "Algorithme status asthmaticus",
+      "publisher": "CHU Sainte-Justine",
+      "edition": "Révisé décembre 2019",
+      "kind": "algorithme_etablissement",
+      "scope": "Urgence pédiatrique, voir les limites de l’éditeur",
+      "url": "https://www.urgencehsj.ca/wp-content/uploads/Asthme-Status-Algorithme-20191206-EDT.pdf",
+      "media": "pdf",
+      "sha256": "sha256:937b15f571d00fd8cd9a3488949f7dedf425795e0b601549dc9afa8ed03e924d"
+    },
+    {
+      "id": "inesss-iu-pmn",
+      "title": "Protocole médical national — infection urinaire",
+      "publisher": "INESSS",
+      "edition": "Avril 2026",
+      "kind": "protocole_national",
+      "scope": "Québec, personnes de 14 ans et plus, critères et exclusions du document",
+      "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Ordonnances_collectives/Infection_urinaire/INESSS_Infection_urinaire_PMN.pdf",
+      "media": "pdf",
+      "sha256": "sha256:17b0fc00bbafe08d2cf2c88008d9f8fa6a6835b14fab8ada124ad745a4c362ac"
+    },
+    {
+      "id": "inesss-iu-oc",
+      "title": "Modèle d’ordonnance collective — infection urinaire",
+      "publisher": "INESSS",
+      "edition": "Document associé au PMN",
+      "kind": "modele_ordonnance",
+      "scope": "Modèle institutionnel à rattacher au protocole associé",
+      "url": "https://www.inesss.qc.ca/fileadmin/doc/INESSS/Ordonnances_collectives/Infection_urinaire/INESSS_Infection_urinaire_OC.pdf",
+      "media": "pdf",
+      "sha256": "sha256:8110d9db5ecd54d6657af75fae5f1fa585e647cd697abd59b5030ee919face7a"
+    },
+    {
+      "id": "avc-module",
+      "title": "Recommandations canadiennes — prise en charge de l’AVC en phase aiguë",
+      "publisher": "Cœur + AVC",
+      "edition": "Module 2022–2025, section 4",
+      "kind": "recommandation_canadienne",
+      "scope": "Évaluation et prise en charge au service des urgences, section 4",
+      "url": "https://www.pratiquesoptimalesavc.ca/-/media/1-stroke-best-practices/acute-stroke-management/french/csbpr7-acute-stroke-management-module-final-fr-2022-2025.pdf?rev=d03690a971ce4eb7bb22d9d97f5b58e0",
+      "media": "pdf",
+      "sha256": "sha256:17e72e0530725f36862cc6524c30cc950cece32d44671c2dcdb2c9156ed9d9e4"
+    },
+    {
+      "id": "etg",
+      "title": "Échelle canadienne de triage et de gravité",
+      "publisher": "Comité consultatif national ETG",
+      "edition": "Voir la documentation du comité",
+      "kind": "echelle",
+      "scope": "Urgences canadiennes et personnel de triage",
+      "url": "https://ctas-phctas.ca/?page_id=17",
+      "media": "web"
+    },
+    {
+      "id": "quebec-gestion",
+      "title": "Guide de gestion des urgences",
+      "publisher": "Gouvernement du Québec",
+      "edition": "Page de référence de l’éditeur",
+      "kind": "organisation",
+      "scope": "Gestion des services d’urgence au Québec",
+      "url": "https://www.quebec.ca/sante/professionnels/guide-de-gestion-des-urgences",
+      "media": "web"
+    },
+    {
+      "id": "nhs-pathways",
+      "title": "NHS Pathways",
+      "publisher": "NHS England",
+      "edition": "Page de référence de l’éditeur",
+      "kind": "triage_a_distance",
+      "scope": "Système britannique sous licence",
+      "url": "https://digital.nhs.uk/services/nhs-pathways",
+      "media": "web"
+    }
+  ]
+}
