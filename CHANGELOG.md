@@ -1,3 +1,11 @@
+<!-- koa-c1-docs-20261207:begin -->
+## 2026-12-07 — Consolidation locale et documentation (sans changement de version)
+
+- 127/127 surfaces structurellement vérifiées localement ; qualification et publication demeurent bloquées.
+- [Mode d’emploi IA, preuves et limites](docs/ai/USAGE_C1.md).
+- Les qualifications indépendantes et autorisations de publication ne sont pas acquises.
+<!-- koa-c1-docs-20261207:end -->
+
 # 2026-10-27 — C1/C2 signed offline evidence verifier (read-only)
 
 - Added `tools/c123_offline.py` to verify independent externally issued Ed25519 C1/C2 receipts against exact clean Git/C3 bytes, issuer roles, local revocation list, validity windows and exact path scope.

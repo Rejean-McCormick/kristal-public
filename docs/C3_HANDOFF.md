@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** 127/127 surfaces structurellement vérifiées localement ; qualification et publication demeurent bloquées.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 # C3 — `kristal-public` handoff to C0 / C1 / C2 / C4
 
 **Status: IMPLEMENTED AND LOCALLY TESTED AS A SEALED STAGING PATCH; NOT LIVE; PUBLICATION STILL BLOCKED.**
