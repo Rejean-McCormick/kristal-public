@@ -45,3 +45,7 @@
 
 - [`AI_CONTEXT.md`](AI_CONTEXT.md) — workflow et frontières de confiance propres au dépôt.
 - `PROFIL_INGENIERIE.md` — facultatif, mesuré par RepoSurveyor sur le checkout local avec confirmation.
+
+
+## Hosting scope update — 2026-12-18
+See [the collection scope](../../README.md). This index is specific to the exact hosted revision; a local inventory or a migration copy is not a public release or a withdrawal of existing bytes. Other host inventories and rights remain separately governed. Do not disclose private topology or infer C1/C2/C3 qualification from these documents.

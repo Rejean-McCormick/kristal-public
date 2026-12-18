@@ -46,3 +46,7 @@ Sur le dépôt réel le 7 décembre 2026 : 127 surfaces sur 127, 8 093 fichiers 
 - [docs/C123_SIGNED_GATE.md](../C123_SIGNED_GATE.md)
 - [docs/RELEASE_GATES.md](../RELEASE_GATES.md)
 - [docs/C3_HANDOFF.md](../C3_HANDOFF.md)
+
+
+## Hosting scope update — 2026-12-18
+See [the collection scope](../../README.md). This index is specific to the exact hosted revision; a local inventory or a migration copy is not a public release or a withdrawal of existing bytes. Other host inventories and rights remain separately governed. Do not disclose private topology or infer C1/C2/C3 qualification from these documents.

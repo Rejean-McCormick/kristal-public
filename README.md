@@ -9,11 +9,13 @@
 
 # kristal-public
 
+> **Hosting boundary update — 2026-12-18.** This public collection remains an independent historical read surface. Its index refers only to this repository at its own revision; do not treat it as the authoritative inventory of all Kristals or of separately governed hosting destinations. The December snapshot contains an index with 127 entries; this is an observation of content, not a new integrity test or independent qualification. Migration or copying does not retract previously visible bytes. Do not disclose private routing, authorization records or host directories here. The original C1/C2/C3 publication gates remain in force; no change to visibility, content or public release is implied.
+
 **Kristal v10 GitHub collection host — public, read-only structural controls, publication sealed.**
 
 This repository holds node metadata, state snapshots, and *eligible* derived read surfaces for explicitly approved Kristals. It is **not** the semantic owner of the hosted states, not the Authoring Kit, not a fact-validation service, and not an automatic publication authority.
 
-> **Current supplied snapshot status (2026-11-09): `BLOCKED` for hosted collection qualification.**
+> **Historical supplied snapshot status (2026-11-09): `BLOCKED` for hosted collection qualification at that date.**
 > `kristals/index.json` **is present** in the supplied ZIP, but `tools/c3_collection.py --repo . validate-index` fails because the Aerospace read-surface manifest refers to `canon/domain/v11/updates/wikidata-2026-10-27-v11-1/normalized-KA-KS-candidates.jsonl.gz`, which is absent. The offline audit also detects Bootstrap-managed file-hash drift. C1 independent qualification and C2 public authorization remain `NOT_VERIFIED`. Do not create a substitute file or index to force C3 PASS. The root genesis state is not Zoology.
 
 ## Quick local checks
@@ -29,13 +31,13 @@ python tools/c3_collection.py --repo . scan
 
 `repository_audit.py` prints a machine-readable, read-only local report: observed node/root identities, discovered slugs, collection integrity, C1/C2 verification status, and managed-file SHA drift. Without `--strict` it returns 0 to allow inspection even of an incomplete repository; with `--strict` it exits nonzero for integrity failures or detected Bootstrap drift.
 
-`validate-index` is **blocked on the supplied snapshot** due to unresolved referenced bytes, even though the index exists. A green regression-test job does **not** mean the collection is publishable.
+`validate-index` was **blocked in the 2026-11-09 snapshot** due to unresolved referenced bytes. The dated 2026-12-07 local structural observation is recorded above; recheck the exact current revision before making any claim. A green regression-test job does **not** mean the collection is publishable.
 
 ## C1/C2 signed evidence preflight (new — still sealed)
 
 A separate offline tool, `tools/c123_offline.py`, can now verify **real Ed25519 signatures** for externally issued C1 qualification and C2 approval receipts against an independently protected trust policy **outside this repository**, while requiring a clean exact Git commit and a structurally valid C3 collection. It checks exact digest/scope binding, expiration, revocation lists and independent signing keys. **It never authorizes a public write or creates a release**; proof of issuer legitimacy, fresh revocation state, genuine approvals and immutable remote release remain external obligations.
 
-See [Signed C1/C2 Gate](docs/C123_SIGNED_GATE.md) and [Immutable Release Plan](docs/IMMUTABLE_RELEASE_PLAN.md). The collection remains **BLOCKED** pending complete C3 evidence, resolution of the missing Aerospace bytes and separate owner C1/C2 approvals. The local signed-gate tests do not grant those approvals. Unit tests use ephemeral synthetic signers and do not constitute real approval.
+See [Signed C1/C2 Gate](docs/C123_SIGNED_GATE.md) and [Immutable Release Plan](docs/IMMUTABLE_RELEASE_PLAN.md). The collection remains **BLOCKED** for publication pending complete scoped evidence and separate owner C1/C2 approvals. The November snapshot reported missing Aerospace bytes; the December 7 local structural report did not reproduce the missing gzip files, but still reported Bootstrap drift and no remote revision check. The local signed-gate tests do not grant those approvals. Unit tests use ephemeral synthetic signers and do not constitute real approval.
 
 ## Repository map
 
@@ -48,7 +50,7 @@ See [Signed C1/C2 Gate](docs/C123_SIGNED_GATE.md) and [Immutable Release Plan](d
 | `state/state-snapshot.json` | Collection root/genesis state, with no members |
 | `kristals/zoology/state/state-snapshot.json` | Independently identified Zoology v9 snapshot |
 | `kristals/<slug>/.kristal/sync-manifest.json` | Manager-generated exact read-surface manifest, when genuinely available |
-| `kristals/index.json` | Derived collection discovery index, **present but collection-wide C3 validation BLOCKED** |
+| `kristals/index.json` | Derived collection discovery index; **present**, latest dated local structural result separate from the blocked qualification/publication gate |
 | `tools/c3_collection.py` | Local C3 structural index/surface validator and optional candidate index generator |
 | `tools/repository_audit.py` | Local status, identity and Bootstrap-drift diagnostics; never authorizes publication |
 | `tools/c123_offline.py` | Detached external C1/C2 Ed25519 receipt verification (read-only, no publication permission) |

@@ -18,3 +18,7 @@ Ce fichier est une **proposition de navigation** issue du snapshot du 20 novembr
 - Ne pas agir sur Git, données privées, déploiements, permissions ou preuves de maturité sans validation explicite.
 - Exécuter seulement les tests du propriétaire après vérification de leurs préconditions; conserver les résultats et refus.
 - Ne pas imposer Kristal Framework v11 pour lire ou documenter un dépôt historique.
+
+
+## Hosting boundary — 2026-12-18
+Read [the collection scope](README.md) and [the C1 usage guide](docs/ai/USAGE_C1.md). Treat this collection as a separately governed historical public read surface, not a universal fleet registry. Never import private host routing or authority data here, remove historical bytes, or bypass publication gates during documentation maintenance.

@@ -48,3 +48,7 @@ La description ci-dessous est rattachée au `README.md` du snapshot; vérifier l
 ## Compatibilité Framework
 
 S’il y a une dépendance Kristal, lire la révision du Framework et le profil **effectivement adoptés** par ce dépôt. Les nouvelles conventions v11 (identités sémantiques, dictionnaires séparés, provenance) servent de référence lorsque compatibles; **ne pas bloquer** la navigation IA ni imposer la migration de données historiques pour cette seule raison.
+
+
+## Hosting scope update — 2026-12-18
+See [the collection scope](../../README.md). This index is specific to the exact hosted revision; a local inventory or a migration copy is not a public release or a withdrawal of existing bytes. Other host inventories and rights remain separately governed. Do not disclose private topology or infer C1/C2/C3 qualification from these documents.
