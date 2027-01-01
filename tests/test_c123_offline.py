@@ -141,8 +141,9 @@ class OfflineGateTests(unittest.TestCase):
             self.verify()
 
     def test_gitless_checkout_rejected(self):
-        import shutil
-        shutil.rmtree(self.root/'.git')
+        # Git marks object files read-only on Windows. Move the fixture metadata
+        # aside so the test exercises a gitless checkout on every platform.
+        (self.root/'.git').rename(Path(self.private.name)/'git-metadata')
         with self.assertRaisesRegex(gate.GateError,'missing or unusable Git'):
             self.verify()
 

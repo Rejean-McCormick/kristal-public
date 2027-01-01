@@ -2,6 +2,14 @@
 
 **Requires joint C0 / Framework / Bootstrap / C1 / C2 review. No pin is automatically changed by this repository update.**
 
+## Local reconciliation of the five managed files
+
+The original ledger and its five matching files were verified against commit `2ab4567`. The three JSON descriptors match that commit after restoring LF line endings. Git attributes now preserve those bytes on Windows.
+
+The two workflows match the read-only C3 versions in commit `31f0052`. The qualification workflow checks the collection and member snapshots. The publication workflow requires a selected slug, has read-only permissions and stops before release. The local ledger records these two reviewed versions. The original workflow pin is preserved.
+
+This reconciliation concerns the local checkout. The review requirements below apply before any remote change. The following observations describe the earlier snapshot.
+
 ## Observed references
 
 - Existing repository workflows reference `Rejean-McCormick/KristalV10@27c0c7db3d79a4597c1c964fe8281fa35b5f858a` and run the commands available at that revision.

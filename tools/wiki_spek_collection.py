@@ -118,7 +118,7 @@ def generate(*,collection:Path,packages:Path,spek_root:Path,output:Path,
                  'kristals':bindings,'files':hashes}
         if write:
             stage=tmp/'final';stage.mkdir()
-            for name,content in pages.items():(stage/name).write_text(content,encoding='utf8')
+            for name,content in pages.items():(stage/name).write_bytes(content.encode('utf8'))
             (stage/'manifest.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf8')
             # Verify locally before any file leaves private staging.
             for name,digest in hashes.items():

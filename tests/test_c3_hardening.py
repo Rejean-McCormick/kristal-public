@@ -1,6 +1,7 @@
 """Adversarial regressions for the C3 structural verifier (not C1/C2)."""
 import json
 from pathlib import Path
+import shutil
 import sys
 import tempfile
 import unittest
@@ -69,9 +70,29 @@ class HardeningTests(unittest.TestCase):
         self.assertEqual(result['collection_index_present'], (root/'kristals/index.json').is_file())
         self.assertFalse(result['approval_to_publish'])
         self.assertEqual(result['c1_independent_qualification'],'NOT_VERIFIED')
-        self.assertEqual(result['bootstrap_managed_hashes'],'DRIFT')
-        self.assertGreaterEqual(len(result['managed_file_drift']),1)
+        self.assertEqual(result['bootstrap_managed_hashes'],'MATCH')
+        self.assertEqual(result['managed_file_drift'],[])
         self.assertEqual(before,(root/'.kristal/bootstrap-state.json').read_bytes())
+
+    def test_bootstrap_drift_is_reported_without_rewriting_the_ledger(self):
+        source = Path(__file__).resolve().parents[1]
+        self.write_index()
+        ledger = Path('.kristal/bootstrap-state.json')
+        paths = json.loads((source/ledger).read_bytes())['managed_files']
+        for name in [ledger, *paths, 'state/state-snapshot.json']:
+            destination = self.root/name
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source/name, destination)
+        before = (self.root/ledger).read_bytes()
+        self.assertEqual(repository_audit.audit(self.root)['bootstrap_managed_hashes'], 'MATCH')
+        changed = '.kristal/node.json'
+        path = self.root/changed
+        path.write_bytes(path.read_bytes() + b'\n')
+        result = repository_audit.audit(self.root)
+        self.assertEqual(result['bootstrap_managed_hashes'], 'DRIFT')
+        self.assertEqual(result['managed_file_drift'], [{'path': changed, 'status': 'HASH_DRIFT'}])
+        self.assertFalse(result['approval_to_publish'])
+        self.assertEqual((self.root/ledger).read_bytes(), before)
 
     def test_public_workflow_is_sealed_without_owner_qualification(self):
         root = Path(__file__).resolve().parents[1]

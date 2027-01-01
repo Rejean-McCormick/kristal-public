@@ -92,7 +92,7 @@ def prepare(*,private:Path,output:Path,write:bool=False)->dict:
     if write:
         with tempfile.TemporaryDirectory(prefix='wiki-review-stage-',dir=output.parent) as td:
             temp=Path(td)
-            for name,body in pages.items():(temp/name).write_text(body,encoding='utf8')
+            for name,body in pages.items():(temp/name).write_bytes(body.encode('utf8'))
             (temp/'release-manifest.json').write_text(json.dumps(release,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
             review={'format':'kristal.wiki-review/1.0','status':'PENDING',
                     'reviewer':'','scope':'Wiki release pages only; does not replace signed C1/C2',

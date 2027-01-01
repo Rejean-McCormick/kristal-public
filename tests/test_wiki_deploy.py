@@ -13,7 +13,7 @@ class WikiDeployTests(unittest.TestCase):
         private=r/'private';wiki=private/'wiki'
         pages={'Home.md':'# Home\n\n**Brouillon privé — aucune publication ni autorisation C1/C2 effectuée**\n',
                '_Sidebar.md':'# Menu\n','Kristal-ai.md':'# AI\n\n**Brouillon privé, non autorisé à la publication**\n'}
-        for name,body in pages.items():p=wiki/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(body)
+        for name,body in pages.items():p=wiki/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(body.encode('utf8'))
         wr(wiki/'manifest.json',{'format':'spek.wiki-collection-candidate/1.0',
             'status':'PRIVATE_NOT_PUBLISHED','repository':'Rejean-McCormick/kristal-public',
             'revision':self.REV,'files':{n:hashlib.sha256(t.encode()).hexdigest() for n,t in pages.items()}})

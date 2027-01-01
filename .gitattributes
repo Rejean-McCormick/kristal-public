@@ -1,5 +1,13 @@
 kristals/** -text
 
+# Bootstrap verifies the exact bytes of these files on every platform.
+.kristal/bootstrap-state.json text eol=lf
+.kristal/node.json text eol=lf
+.kristal/capabilities.json text eol=lf
+.kristal/bindings/github.json text eol=lf
+.github/workflows/kristal-qualify.yml text eol=lf
+.github/workflows/kristal-publish.yml text eol=lf
+
 # BEGIN GITSINK OVERLAY 9.1
 *.py text eol=lf
 *.pyw text eol=lf

@@ -8,6 +8,8 @@
 
 ## Local 3.2.2 workflow
 
+Run these commands in the full authoring workspace.
+
 ```bash
 python tools/kristal.py check .
 python tools/kristal.py build-v9 .
@@ -19,7 +21,7 @@ See `docs/00_INTENT_AND_SCOPE.md` through `docs/07_HOSTING_AND_PUBLICATION.md` a
 
 ---
 
-## Historical package README (preserved)
+## Historical package README (reading references updated)
 
 # Kristal — King Klown 4.2.0 MEDIA — Kristal v9
 
@@ -50,7 +52,7 @@ State Snapshot
 
 The existing v6 state remains byte-identical as the portable compatibility surface, and `.kristal/v8/` remains a derived language/query/read-model package.
 
-See [`knowledge-base/documentation/KRISTAL_V9.md`](knowledge-base/documentation/KRISTAL_V9.md) and [`.kristal/v9/migration-report.json`](.kristal/v9/migration-report.json).
+See the [native model](docs/02_NATIVE_MODEL.md) and [profile notes](docs/PROFILE_NOTES.md) for the V9 structure. The full authoring workspace includes the historical guide `knowledge-base/documentation/KRISTAL_V9.md` and the report `.kristal/v9/migration-report.json`.
 
 ## Media authority
 

@@ -31,7 +31,8 @@ Les quatre distinctions obligatoires sont :
 
 Le noyau est juridiction-neutre. IFRS sert de jeu de références pour tester éléments, reconnaissance, mesure, présentation, période, devise et revenu. IFRS 18 est marqué comme **émis mais obligatoire à compter des périodes annuelles ouvertes le 1er janvier 2027 ou après**.
 
-## Validation
+## Validation locale
+Les commandes de cette section et de la section de standardisation utilisent les outils de l’espace de travail complet. Voir les [contrôles documentés](docs/06_VALIDATION.md).
 ```bash
 python knowledge-base/tools/validate.py
 ```
@@ -45,5 +46,5 @@ La v1 n’embarque aucun solde réel, aucune déclaration fiscale, aucun plan co
 L'enveloppe a été actualisée pour le **Kristal Authoring Kit v4.0.0-draft.2**, avec inventaire de migration vers le Framework v11. **Le contenu métier reste en v6 et le State v9 garde son engagement historique.** Il ne s'agit pas d'une conversion automatique de ses 581 assertions en KQ/KP/KA/KS.
 
 - Voir [`docs/08_V11_STANDARDIZATION.md`](docs/08_V11_STANDARDIZATION.md) pour les invariants, le plan de migration et ses points bloqués.
-- Voir [`derived/v11/readiness.json`](derived/v11/readiness.json) et [`derived/v11/lexical-inventory.json`](derived/v11/lexical-inventory.json) pour les référents et leurs libellés distincts.
+- Le [modèle natif](docs/02_NATIVE_MODEL.md) distingue les identités des libellés. Dans l’espace de travail complet, les fichiers `derived/v11/readiness.json` et `derived/v11/lexical-inventory.json` détaillent les référents et leurs libellés.
 - Vérification : `python tools/validate-standardization.py` ; reconstruction v9 sans publication : `python tools/build-preserving-v9.py`. Les caches de découverte sont à reconstruire à la demande avec `python tools/kristal.py build-discovery .` (non inclus dans le ZIP).
